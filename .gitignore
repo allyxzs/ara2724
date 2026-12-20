@@ -1,0 +1,31 @@
+# ARA 2724 — Habitat Guardian · Amphibians
+# Local-first: keep site records, evidence and exports out of git
+*.local.json
+*.local.md
+sites/
+exports/
+evidence/
+photos/
+recordings/
+reports/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Node / tooling (tests run with plain node, no install needed)
+node_modules/
+npm-debug.log*
+coverage/
+
+# Temporary files
+*.tmp
+*.log
+.cache/
